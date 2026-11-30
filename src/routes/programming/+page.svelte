@@ -14,14 +14,14 @@
   </script>
   
   <SvelteSeo
-    title="Library Events - Tyendinaga Township Public Library"
-    description="Check out our upcoming events and special programs."
-    canonical="https://ttpl.ca/events"
+    title="Nature Programming - Tyendinaga Township Public Library"
+    description="Check out our upcoming and special Nature programs."
+    canonical="https://ttpl.ca/programming"
     keywords="tyendinaga, shannonville, belleville, ontario, library, books, events, community, resources" />
   <!-- Reusable Page Header -->
   <PageHeader 
-    title="Library Events" 
-    subtitle="Check out our upcoming events and special programs."  />
+    title="Nature Programming"
+    subtitle="Check out our upcoming special Nature programs."  />
   
   <main class="bg-base-100 py-8">
     <MaxWidthContainer>
@@ -40,7 +40,7 @@
       {:else}
         <div class="text-center py-12">
           <p class="text-xl text-gray-600">
-            No upcoming events at the moment. Please check back soon!
+            No upcoming Nature programs at the moment. Please check back soon!
           </p>
         </div>
       {/if}
