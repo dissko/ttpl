@@ -18,7 +18,7 @@
 	<section class="px-4 py-10">
         <div>
             <p class="mt-auto text-xs">
-                <img src="calendar/PollinatorGarden.jpg" alt="Native Pollinator Garden">
+                <img src="pollinator/PollinatorGarden.jpg" alt="Native Pollinator Garden">
             </p>
  
  
