@@ -4,21 +4,21 @@
 </script>
 
 <SvelteSeo
-	title="Library Calendar - Tyendinaga Township Public Library"
-	description="Stay up to date with our events and programs."
-	canonical="https://ttpl.ca/calendar"
+	title="Native Pollinator Garden - Tyendinaga Township Public Library"
+	description="See the Garden."
+	canonical="https://ttpl.ca/pollinator"
 	keywords="tyendinaga, shannonville, belleville, ontario, library, books, events, community, resources"
 />
 
 <main class="bg-base-100">
 	<!-- Hero Section -->
-	<PageHeader title="Calendar" subtitle="Stay up to date with our events and programs." />
+	<PageHeader title="Native Pollinator Garden" subtitle="See the Garden." />
 
 	<!-- Calendar Embed -->
 	<section class="px-4 py-10">
         <div>
             <p class="mt-auto text-xs">
-                <img src="calendar/MonthlyCalendars.jpg" alt="This Month's Calendar">
+                <img src="calendar/PollinatorGarden.jpg" alt="Native Pollinator Garden">
             </p>
  
  
