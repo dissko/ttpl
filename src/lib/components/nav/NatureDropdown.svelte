@@ -3,7 +3,7 @@
 	export let items: { label: string; href: string }[] = [
 		{ label: "Native Pollinator Garden", href: "/pollinator" },
 		{ label: "Bird Cam", href: "/cam" },
-		{ label: "Nature Programming,", href: "/programming," },
+		{ label: "Nature Programming", href: "/programming" },
 		{ label: "Nature Book Reviews", href: "/reviews" },
         
 
