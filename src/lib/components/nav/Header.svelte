@@ -1,6 +1,7 @@
 <script>
 	import ThemeDropdown from "$lib/components/nav/ThemeDropdown.svelte";
 	import AboutDropdown from "$lib/components/nav/AboutDropdown.svelte";
+     import NatureDropdown from "$lib/components/nav/NatureDropdown.svelte";
 </script>
 
 <!-- Mobile Navbar -->
@@ -31,6 +32,9 @@
 			</li>
 			<li><a href="/activities">Activities</a></li>
 			<li><a href="/events">Events</a></li>
+                        <li>
+                <NatureDropdown />
+            </li>
 			<li><a href="/resources">Resources</a></li>
 			<li><a href="/contact">Contact</a></li>
 			<!-- "Special" Book Request Button -->
@@ -54,6 +58,7 @@
 		<AboutDropdown />
 		<a class="btn btn-ghost btn-sm" href="/activities">Activities</a>
 		<a class="btn btn-ghost btn-sm" href="/events">Events</a>
+          <NatureDropdown />
 		<a class="btn btn-ghost btn-sm" href="/resources">Resources</a>
 		<a class="btn btn-ghost btn-sm" href="/contact">Contact</a>
 		<!-- "Special" Book Request Button on Desktop -->

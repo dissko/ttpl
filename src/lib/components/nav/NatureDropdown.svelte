@@ -1,11 +1,11 @@
 <script lang="ts">
 	// Define the about menu items.
 	export let items: { label: string; href: string }[] = [
-		{ label: "Calendar", href: "/calendar" },
-		{ label: "FAQ", href: "/faq" },
-		{ label: "Library Board", href: "/board" },
-		{ label: "Services", href: "/services" },
-        { label: "2025 Annual Report", href: "/report" }
+		{ label: "Native Pollinator Garden", href: "/pollinator" },
+		{ label: "Bird Cam", href: "/cam" },
+		{ label: "Nature Programming,", href: "/programming," },
+		{ label: "Nature Book Reviews", href: "/reviews" },
+        
 
 	];
 </script>
@@ -13,7 +13,7 @@
 <!-- Large screens (md and up): dropdown menu -->
 <div class="hidden md:block dropdown dropdown-end">
 	<button tabIndex="0" class="btn btn-ghost btn-sm">
-		About
+		Explore Nature
 		<i class="fa-solid fa-chevron-down ml-1"></i>
 	</button>
 	<ul tabIndex="0" class="dropdown-content menu bg-base-200 rounded-box z-[1] w-56 gap-2 p-6 shadow">
