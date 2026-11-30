@@ -11,14 +11,14 @@
   </script>
   
   <SvelteSeo
-    title="Resources and Reference Links - Tyendinaga Township Public Library"
-    description="Access our comprehensive electronic resources and reference tools."
-    canonical="https://ttpl.ca/resources"
+    title="Nature Book Reviews - Tyendinaga Township Public Library"
+    description="Some book recommendations for Nature lovers."
+    canonical="https://ttpl.ca/reviews"
     keywords="tyendinaga, shannonville, belleville, ontario, library, books, events, community, resources"/>
   <!-- Page Header -->
   <PageHeader 
-    title="Resources and Reference Links" 
-    subtitle="Access our comprehensive electronic resources and reference tools." />
+    title="Nature Book Reviews"
+    subtitle="Some Book recommendations for Nature lovers" />
   
   <main class="bg-base-100 py-8">
     <div class="container mx-auto px-4">
