@@ -7,9 +7,9 @@
     // Define an interface for event data
 
     export let data: {
-        events: Event[];
+        cam: Event[];
     }
-    const { events } = data;
+    const { cam } = data;
   
   </script>
   

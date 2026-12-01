@@ -5,6 +5,7 @@ import matter from 'gray-matter';
 import type { HomepageItem } from '$lib';
 export async function load() {
   const events = await loadEvents();
+    const cam = await loadCam();
   const activities = await loadActivities();
   const featuredContent = await loadFeatured();
   const homepageItems = await loadHomepageItems();
@@ -41,7 +42,23 @@ async function loadEvents() {
     return data;
   });
 }
-
+async function loadCam() {
+  const eventsDir = path.resolve('content/cam');
+  if (!fs.existsSync(eventsDir)) {
+    console.error('No events directory found');
+    return [];
+  }
+  const camFiles = fs.readdirSync(camDir);
+  if (!camFiles.length) {
+    return [];
+  }
+  return camFiles.map((filename) => {
+    const filePath = path.join(camDir, filename);
+    const fileContent = fs.readFileSync(filePath, 'utf-8');
+    const { data } = matter(fileContent);
+    return data;
+  });
+}
 async function loadActivities() {
   const activitiesDir = path.resolve('content/activities');
   if (!fs.existsSync(activitiesDir)) {
