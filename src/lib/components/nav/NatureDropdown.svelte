@@ -27,7 +27,7 @@
 <!-- This assumes you're putting this inside your mobile menu block -->
 <div class="block md:hidden">
 	<!-- Disabled label -->
-	<span class="menu-title text-base-content/50 px-4 py-2 cursor-default select-none">About</span>
+	<span class="menu-title text-base-content/50 px-4 py-2 cursor-default select-none">Explore Nature</span>
 	<!-- Nested list -->
 	<ul class="ml-4">
 		{#each items as item}
