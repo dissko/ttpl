@@ -10,20 +10,20 @@
 	import posthog from 'posthog-js'
 	import { browser } from '$app/environment';
 
-	onMount(() => {
-	console.log('onMount')
-	if (browser) {
-		console.log('Posthog initialized')
-		posthog.init(
-		'phc_SeMF7KaxKen08S8dnq7zS0S18tWKGCLVHU0dmcCKl1M',
-		{ 
-			api_host: 'https://us.i.posthog.com',
-			person_profiles: 'identified_only', // or 'always' to create profiles for anonymous users as well
-		}
-		)
-	}
-	return
-	});
+	//onMount(() => {
+	//console.log('onMount')
+	//if (browser) {
+		//console.log('Posthog initialized')
+		//posthog.init(
+		//'phc_SeMF7KaxKen08S8dnq7zS0S18tWKG//CLVHU0dmcCKl1M',
+		//{
+			//api_host: //'https://us.i.posthog.com',
+			//person_profiles: //'identified_only', // or //'always' to create //profiles for anonymous //users as well
+		//}
+		//)
+	//}
+	//return
+	//});
 	export let data: {
 		contact: {
 			streetAddress: string;
