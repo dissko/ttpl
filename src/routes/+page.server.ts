@@ -5,7 +5,7 @@ import matter from 'gray-matter';
 import type { HomepageItem } from '$lib';
 export async function load() {
   const events = await loadEvents();
-    const cam = await loadCam();
+  
   const activities = await loadActivities();
   const featuredContent = await loadFeatured();
   const homepageItems = await loadHomepageItems();
