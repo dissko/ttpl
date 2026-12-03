@@ -9,11 +9,11 @@ export async function load() {
 }
 
 
-async function loadEvents() {
-    const eventsDir = path.resolve('content/events');
+async function loadCam() {
+    const eventsDir = path.resolve('content/cam');
     // if the directory doesn't exist, return an empty array
     if (!fs.existsSync(eventsDir)) {
-        console.error('No Events directory found');
+        console.error('No Cam directory found');
         return [];
     }
     const files = fs.readdirSync(eventsDir);
