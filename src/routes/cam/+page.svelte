@@ -40,7 +40,7 @@
       {:else}
         <div class="text-center py-12">
           <p class="text-xl text-gray-600">
-            No upcoming events at the moment. Please check back soon!
+            No pictures at the moment. Please check back soon!
           </p>
         </div>
       {/if}
