@@ -3,20 +3,20 @@ import fs from 'fs';
 import matter from 'gray-matter';
 
 export async function load() {
-    const cam = await loadCam();
+    const events = await loadEvents();
 
-    return { cam: cam };
+    return { events: events };
 }
 
 
-async function loadCam() {
-    const camDir = path.resolve('content/cam');
+async function loadEvents() {
+    const eventsDir = path.resolve('content/events');
     // if the directory doesn't exist, return an empty array
-    if (!fs.existsSync(camDir)) {
-        console.error('No cam directory found');
+    if (!fs.existsSync(eventsDir)) {
+        console.error('No Events directory found');
         return [];
     }
-    const files = fs.readdirSync(camDir);
+    const files = fs.readdirSync(eventsDir);
 
     // if files is empty, return an empty array
     if (!files.length) {
@@ -24,7 +24,7 @@ async function loadCam() {
     }
     return files
         .map((filename) => {
-            const filePath = path.join(camDir, filename);
+            const filePath = path.join(eventsDir, filename);
             const fileContent = fs.readFileSync(filePath, 'utf-8');
             const { data } = matter(fileContent);
 
