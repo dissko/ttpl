@@ -3,7 +3,7 @@ import fs from 'fs';
 import matter from 'gray-matter';
 
 export async function load() {
-    const events = await loadEvents();
+    const events = await loadCam();
 
     return { events: events };
 }
