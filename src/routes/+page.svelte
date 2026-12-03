@@ -7,7 +7,7 @@
 	import FeatureSection from '$lib/components/home/FeatureSection.svelte';
 	import type { HomepageItem } from '$lib';
 	import SvelteSeo from "svelte-seo";
-	import TrafficCounter from '$lib/TrafficCounter.svelte';
+
 
 	// The load function's return value is available as data in the page store
 	export let data: {

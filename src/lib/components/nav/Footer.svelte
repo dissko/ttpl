@@ -1,5 +1,5 @@
 <script lang="ts">
-  	import TrafficCounter from '$lib/TrafficCounter.svelte';
+
     export let contact: {
       streetAddress: string;
       cityProvince: string;

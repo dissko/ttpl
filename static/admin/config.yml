@@ -260,10 +260,4 @@ collections:
           - { label: "TikTok Link", name: "tiktok", widget: "string" }
           - { label: "Pinterest Link", name: "pinterest", widget: "string" }
   
-  - name: "traffic"
-    label: "Traffic Counter"
-    folder: "src/traffic"
-    create: true
-    identifier_field: "count"
-    fields:
-      - { label: "Count", name: "count", widget: "number" }
+
