@@ -15,13 +15,13 @@
   
   <SvelteSeo
     title="Library Events - Tyendinaga Township Public Library"
-    description="Check out our upcoming events and special programs."
+    description="Check out our bird cam photos."
     canonical="https://ttpl.ca/cam"
     keywords="tyendinaga, shannonville, belleville, ontario, library, books, events, community, resources" />
   <!-- Reusable Page Header -->
   <PageHeader 
-    title="Library Events" 
-    subtitle="Check out our upcoming events and special programs."  />
+    title="Bird Cam Photos"
+    subtitle="Check out our Bird Cam Photos."  />
   
   <main class="bg-base-100 py-8">
     <MaxWidthContainer>
