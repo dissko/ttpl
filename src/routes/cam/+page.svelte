@@ -7,9 +7,9 @@
     // Define an interface for cam data
 
     export let data: {
-        cam: Event[];
+        cams: Event[];
     }
-    const { cam } = data;
+    const { cams } = data;
   
   </script>
   
@@ -27,7 +27,7 @@
     <MaxWidthContainer>
       {#if cam.length > 0}
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 px-4">
-          {#each events as event}
+          {#each cams as cam}
             <FeaturedCard 
               title={cam.title}
               description={cam.description}
