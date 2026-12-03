@@ -4,20 +4,20 @@ import matter from 'gray-matter';
 import type { Resource } from '$lib';
 
 export async function load() {
-    const resources = await loadResources();
+    const resources = await loadReviews();
     return {
         resources
     };
 }
-async function loadResources() {
-    const resourceDir = path.resolve('content/resources');
+async function loadReviews() {
+    const resourceDir = path.resolve('content/reviews');
     if (!fs.existsSync(resourceDir)) {
-        console.error('No resources found');
+        console.error('No reviews found');
         return [];
     }
     const files = fs.readdirSync(resourceDir);
     if (!files.length) {
-        console.error('No resources found');
+        console.error('No reviews found');
         return [];
     }
     return files.map((file) => {
