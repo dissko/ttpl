@@ -3,17 +3,17 @@ import fs from 'fs';
 import matter from 'gray-matter';
 
 export async function load() {
-    const events = await loadCam();
+    const events = await loadProgramming();
 
     return { events: events };
 }
 
 
-async function loadCam() {
-    const eventsDir = path.resolve('content/cam');
+async function loadProgramming() {
+    const eventsDir = path.resolve('content/programming');
     // if the directory doesn't exist, return an empty array
     if (!fs.existsSync(eventsDir)) {
-        console.error('No Cam directory found');
+        console.error('No Programming directory found');
         return [];
     }
     const files = fs.readdirSync(eventsDir);
