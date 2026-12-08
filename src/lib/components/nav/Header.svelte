@@ -30,9 +30,9 @@
 			<li>
 				<AboutDropdown />
 			</li>
-			<li><a href="/activities">Activities</a></li>
-			<li><a href="/events">Events</a></li>
-                        <li>
+               <li>
+                <ActivitiesDropdown />
+            </li>
                 <NatureDropdown />
             </li>
 			<li><a href="/resources">Resources</a></li>
