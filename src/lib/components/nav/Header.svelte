@@ -58,8 +58,7 @@
         <a class="btn btn-ghost btn-sm" href="/">Home</a>
 		<AboutDropdown />
           <ActivitiesDropdown />
-
-                  <NatureDropdown />
+            <NatureDropdown />
 		<a class="btn btn-ghost btn-sm" href="/resources">Resources</a>
 		<a class="btn btn-ghost btn-sm" href="/contact">Contact</a>
 		<!-- "Special" Book Request Button on Desktop -->
