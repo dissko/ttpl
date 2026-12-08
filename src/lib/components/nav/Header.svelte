@@ -2,6 +2,7 @@
 	import ThemeDropdown from "$lib/components/nav/ThemeDropdown.svelte";
 	import AboutDropdown from "$lib/components/nav/AboutDropdown.svelte";
      import NatureDropdown from "$lib/components/nav/NatureDropdown.svelte";
+          import ActivitiesDropdown from "$lib/components/nav/ActivitiesDropdown.svelte";
 </script>
 
 <!-- Mobile Navbar -->
@@ -58,6 +59,10 @@
         <a class="btn btn-ghost btn-sm" href="/">Home</a>
 		<AboutDropdown />
           <ActivitiesDropdown />
+                  <a class="btn btn-ghost btn-sm" href="/activities">Activities</a>
+                  <a class="btn btn-ghost btn-sm" href="/events">Events</a>
+          
+          
             <NatureDropdown />
 		<a class="btn btn-ghost btn-sm" href="/resources">Resources</a>
 		<a class="btn btn-ghost btn-sm" href="/contact">Contact</a>
