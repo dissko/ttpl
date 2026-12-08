@@ -57,7 +57,7 @@
   
         <a class="btn btn-ghost btn-sm" href="/">Home</a>
 		<AboutDropdown />
-          <ActivitesDropdown />
+          <ActivitiesDropdown />
 
                   <NatureDropdown />
 		<a class="btn btn-ghost btn-sm" href="/resources">Resources</a>
