@@ -33,6 +33,7 @@
                <li>
                 <ActivitiesDropdown />
             </li>
+            <li>
                 <NatureDropdown />
             </li>
 			<li><a href="/resources">Resources</a></li>
