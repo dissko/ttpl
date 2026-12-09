@@ -187,11 +187,12 @@ collections:
     label: "business - sector 2"
     folder: "content/sector2"
     create: true
-    slug: "{{fields.name}}"
+    identifier_field: "date"
+    slug: "{{date}}"
+    preview_path: "{{date}}"
     fields:
-      - { label: "Name", name: "name", widget: "string" }
-      - { label: "PDF File", name: "pdf", widget: "file" }
-      
+      - { label: "Date", name: "date", widget: "datetime", time_format: false, date_format: "YYYY-MM-DD", format: "YYYY-MM-DD" }
+      - { label: "PDF File", name: "fileLink", widget: "file" }
   - name: "sector 3"
     label: "business - sector 3"
     folder: "content/sector3"
