@@ -43,7 +43,7 @@
 />
 
 <PageHeader
-	title="Library Businesses"
+	title="Local Businesses"
 	subtitle="See some local businesses from different sectors."
 	
 />
