@@ -3,9 +3,9 @@ import fs from 'fs';
 import matter from 'gray-matter';
 
 export async function load() {
-    const meetingMinutes = await loadSector2();
+    const sector2 = await loadSector2();
 
-    return { meetingMinutes: meetingMinutes };
+    return { sector2: sector2 };
 }
 
 async function loadSector2(){
