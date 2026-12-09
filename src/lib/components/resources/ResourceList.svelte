@@ -23,7 +23,7 @@
 			{/each}
 		{:else}
 			<p class="py-8 text-center text-lg text-gray-600">
-				No resources available at the moment. Please check back later!
+				No reviews available at the moment. Please check back later!
 			</p>
 		{/if}
 	</MaxWidthContainer>
