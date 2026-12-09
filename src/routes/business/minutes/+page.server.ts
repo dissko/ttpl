@@ -8,8 +8,8 @@ export async function load() {
     return { meetingMinutes: meetingMinutes };
 }
 
-async function loadMeetingMinutes(){
-    const meetingMinutesDir = path.resolve('content/meeting-minutes');
+async function loadSector2(){
+    const meetingMinutesDir = path.resolve('content/sector2');
     // if the directory doesn't exist, return an empty array
     if (!fs.existsSync(meetingMinutesDir)) {
         console.error('No Sector 2 directory found');
