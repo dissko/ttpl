@@ -12,7 +12,7 @@ async function loadMeetingMinutes(){
     const meetingMinutesDir = path.resolve('content/meeting-minutes');
     // if the directory doesn't exist, return an empty array
     if (!fs.existsSync(meetingMinutesDir)) {
-        console.error('No Meeting Minutes directory found');
+        console.error('No Sector 2 directory found');
         return [];
     }
     const files = fs.readdirSync(meetingMinutesDir);
