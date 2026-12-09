@@ -47,7 +47,7 @@
     </div>
     {#if !isCeoSection}
     <div class="mt-6 text-center">
-        <a href="/board/minutes" class="btn btn-secondary">View All Meeting Minutes</a>
+        <a href="/business/minutes" class="btn btn-secondary">View All Sector 2</a>
     </div>
     {/if}
 </section>

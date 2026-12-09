@@ -1,8 +1,8 @@
 <script lang="ts">
-  import MeetingMinuteItem from './MeetingMinuteItem.svelte';
+  import Sector2Item from './Sector2Item.svelte';
   export let reports: { date: string; fileLink: string }[] = [];
 
-  const heading = 'CEO Reports';
+  const heading = 'Sector 4';
   const topThree = reports.slice(0, 3);
 </script>
 
@@ -14,7 +14,7 @@
   {:else}
     <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
       {#each topThree as item}
-        <MeetingMinuteItem date={item.date} fileLink={item.fileLink} isCeo={true} />
+        <Sector2Item date={item.date} fileLink={item.fileLink} isCeo={true} />
       {/each}
     </div>
 
