@@ -8,15 +8,15 @@
 
 	export let data: {
 		
-		meetingMinutes: {
+		sector2: {
 			date: string;
 			fileLink: string;
 		}[];
-		meetingAgendas: {
+		sector3: {
 			date: string;
 			fileLink: string;
         }[];
-        ceoReports: {
+        sector4: {
             date: string;
             fileLink: string;
 		}[];
