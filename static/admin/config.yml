@@ -182,15 +182,6 @@ collections:
       - { label: "Link", name: "link", widget: "string", required: false }
       - { label: "Button Text", name: "buttonText", widget: "string", required: false }
     # Business
-  - name: "sector 1"
-    label: "business - sector 1"
-    folder: "content/sector1"
-    create: true
-    slug: "{{fields.name}}"
-    fields:
-      - { label: "Name", name: "name", widget: "string" }
-      - { label: "Role", name: "role", widget: "string" }
-      - { label: "Order", name: "order", widget: "number" }
 
   - name: "sector 2"
     label: "business - sector 2"
@@ -202,7 +193,7 @@ collections:
       - { label: "PDF File", name: "pdf", widget: "file" }
       
   - name: "sector 3"
-    label: "Library Board - sector 3"
+    label: "business - sector 3"
     folder: "content/sector3"
     create: true
     identifier_field: "date"
