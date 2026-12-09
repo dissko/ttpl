@@ -3,6 +3,7 @@
 	import AboutDropdown from "$lib/components/nav/AboutDropdown.svelte";
      import NatureDropdown from "$lib/components/nav/NatureDropdown.svelte";
           import ActivitiesDropdown from "$lib/components/nav/ActivitiesDropdown.svelte";
+                    import CommunityDropdown from "$lib/components/nav/CommunityDropdown.svelte";
 </script>
 
 <!-- Mobile Navbar -->
