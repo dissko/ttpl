@@ -9,10 +9,10 @@
     const dateTitle = new Date(date).toLocaleDateString('en-US', { month: 'long', year: 'numeric' });
 
     const title = isAgenda
-        ? `Sector 3 - ${dateTitle}`
+        ? `sector3 - ${dateTitle}`
         : isCeo
-        ? `Sector 4 - ${dateTitle}`
-        : `Sector 2 - ${dateTitle}`;
+        ? `sector4 - ${dateTitle}`
+        : `sector2 - ${dateTitle}`;
 
     // display Date should be DayOfWeek MMMM DD, YYYY (leave unchanged)
     const displayDate = new Date(date).toLocaleDateString('en-US', {
