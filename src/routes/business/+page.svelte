@@ -2,7 +2,7 @@
 	import PageHeader from '$lib/components/PageHeader.svelte';
 	import BoardMembers from '$lib/components/board/BoardMembers.svelte';
 	import LibraryPolicies from '$lib/components/board/LibraryPolicies.svelte';
-	import MeetingMinutes from '$lib/components/board/Sector2.svelte';
+	import Sector2 from '$lib/components/board/Sector2.svelte';
 	import MeetingAgendas from '$lib/components/board/MeetingAgendas.svelte';
     import CeoReports from '$lib/components/board/CeoReports.svelte';
 
