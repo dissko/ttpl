@@ -36,25 +36,23 @@
 </script>
 
 <SvelteSeo
-	title="Library Board - Tyendinaga Township Public Library"
+	title="Local Businesses- Tyendinaga Township Public Library"
 	description="See some local businesses from different sectors."
 	canonical="https://ttpl.ca/board"
 	keywords="tyendinaga, shannonville, belleville, ontario, library, books, events, community, resources"
 />
 
 <PageHeader
-	title="Library Board"
+	title="Library Businesses"
 	subtitle="See some local businesses from different sectors."
-	contact="ttpllibraryboard@gmail.com"
+	
 />
 
 <main class="bg-base-100">
 	<div class="container mx-auto px-4 py-8">
-		<BoardMembers members={boardMembers} />
 		<MeetingMinutes meeting={meetingMinutes} />
         <MeetingAgendas meeting={meetingAgendas} />
         <CeoReports reports={ceoReports} />
-		<LibraryPolicies {policies} />
 	</div>
 </main>
 
