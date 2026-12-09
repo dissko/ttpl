@@ -214,16 +214,7 @@ collections:
       - { label: "Date", name: "date", widget: "datetime", time_format: false, date_format: "YYYY-MM-DD", format: "YYYY-MM-DD" }
       - { label: "PDF File", name: "fileLink", widget: "file" }
 
-  - name: "sector 5"
-    label: "business - sector 5"
-    folder: "content/sector5"
-    create: true
-    identifier_field: "date"
-    slug: "{{date}}"
-    preview_path: "{{date}}"
-    fields:
-      - { label: "Date", name: "date", widget: "datetime", time_format: false, date_format: "YYYY-MM-DD", format: "YYYY-MM-DD" }
-      - { label: "PDF File", name: "fileLink", widget: "file" }
+
       # archives
   - name: "archives"
     label: "archives Page - files"
