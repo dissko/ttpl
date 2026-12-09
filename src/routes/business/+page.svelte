@@ -2,7 +2,7 @@
 	import PageHeader from '$lib/components/PageHeader.svelte';
 	import BoardMembers from '$lib/components/board/BoardMembers.svelte';
 	import LibraryPolicies from '$lib/components/board/LibraryPolicies.svelte';
-	import MeetingMinutes from '$lib/components/board/MeetingMinutes.svelte';
+	import MeetingMinutes from '$lib/components/board/Sector2.svelte';
 	import MeetingAgendas from '$lib/components/board/MeetingAgendas.svelte';
     import CeoReports from '$lib/components/board/CeoReports.svelte';
 
@@ -32,7 +32,7 @@
 		}[];
 	};
 
-	const { boardMembers, policies, meetingMinutes, meetingAgendas, ceoReports } = data;
+	const { boardMembers, policies, sector2, sector3, sector4 } = data;
 </script>
 
 <SvelteSeo
@@ -50,9 +50,9 @@
 
 <main class="bg-base-100">
 	<div class="container mx-auto px-4 py-8">
-		<MeetingMinutes meeting={meetingMinutes} />
-        <MeetingAgendas meeting={meetingAgendas} />
-        <CeoReports reports={ceoReports} />
+		<MeetingMinutes meeting={sector2} />
+        <MeetingAgendas meeting={sector3} />
+        <CeoReports reports={sector4} />
 	</div>
 </main>
 
