@@ -21,7 +21,7 @@
   <!-- Reusable Page Header -->
   <PageHeader 
     title="Local History"
-    subtitle="Check out our Bird Cam Photos."  />
+    subtitle="Check out some local history."  />
   
   <main class="bg-base-100 py-8">
     <MaxWidthContainer>
