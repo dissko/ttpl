@@ -16,7 +16,7 @@
 <SvelteSeo
 	title="Sector 2 - Tyendinaga Township Public Library"
 	description="View the sector 2."
-	canonical="https://ttpl.ca/business/sector2"
+	canonical="https://ttpl.ca/business/minutes"
 	keywords="tyendinaga, shannonville, belleville, ontario, library, books, events, community, resources"
 />
 <MaxWidthContainer>
