@@ -1,34 +1,34 @@
 <script lang="ts">
 	import MaxWidthContainer from '$lib/components/MaxWidthContainer.svelte';
 	import SvelteSeo from 'svelte-seo';
-	import MeetingMinutesList from '$lib/components/board/MeetingMinutesList.svelte';
+	import Sector2List from '$lib/components/business/Sector2List.svelte';
 
 	export let data: {
-		meetingMinutes: {
+		sector2: {
 			date: string;
 			fileLink: string;
 		}[];
 	};
 
-	const { meetingMinutes } = data;
+	const { sector2 } = data;
 </script>
 
 <SvelteSeo
 	title="Sector 2 - Tyendinaga Township Public Library"
-	description="View the minutes from our Library Board meetings."
-	canonical="https://ttpl.ca/board/minutes"
+	description="View the sector 2."
+	canonical="https://ttpl.ca/business/sector2"
 	keywords="tyendinaga, shannonville, belleville, ontario, library, books, events, community, resources"
 />
 <MaxWidthContainer>
 	<div class="breadcrumbs p-4 text-sm">
 		<ul>
-			<li><a href="/board">Library Board</a></li>
+			<li><a href="/business">Local Businesses</a></li>
 			<li>Sector 2</li>
 		</ul>
 	</div>
 	<main class="bg-base-100">
 		<div class="container mx-auto my-4 px-4">
-			<MeetingMinutesList minutes={meetingMinutes} />
+			<Sector2List minutes={sector2} />
 		</div>
 	</main>
 </MaxWidthContainer>

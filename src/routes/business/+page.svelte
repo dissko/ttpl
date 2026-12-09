@@ -1,8 +1,8 @@
 <script lang="ts">
 	import PageHeader from '$lib/components/PageHeader.svelte';
-	import Sector2 from '$lib/components/board/Sector2.svelte';
-	import Sector3 from '$lib/components/board/Sector3.svelte';
-    import Sector4 from '$lib/components/board/Sector4.svelte';
+	import Sector2 from '$lib/components/business/Sector2.svelte';
+	import Sector3 from '$lib/components/business/Sector3.svelte';
+    import Sector4 from '$lib/components/business/Sector4.svelte';
 
 	import SvelteSeo from 'svelte-seo';
 
