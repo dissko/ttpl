@@ -71,7 +71,7 @@ async function loadPolicies() {
 }
 
 async function loadMeetingMinutes(){
-    const meetingMinutesDir = path.resolve('content/meeting-minutes');
+    const meetingMinutesDir = path.resolve('content/sector2');
     // if the directory doesn't exist, return an empty array
     if (!fs.existsSync(meetingMinutesDir)) {
         console.error('No Sector 2 directory found');
@@ -99,10 +99,10 @@ async function loadMeetingMinutes(){
 }
 
 async function loadMeetingAgendas(){
-    const meetingAgendasDir = path.resolve('content/meeting-agendas');
+    const meetingAgendasDir = path.resolve('content/sector3');
     // if the directory doesn't exist, return an empty array
     if (!fs.existsSync(meetingAgendasDir)) {
-        console.error('No Meeting Agendas directory found');
+        console.error('No sector3 directory found');
         return [];
     }
     const files = fs.readdirSync(meetingAgendasDir);
@@ -127,10 +127,10 @@ async function loadMeetingAgendas(){
 }
 
 async function loadCeoReports(){
-    const ceoReportsDir = path.resolve('content/ceo-reports');
+    const ceoReportsDir = path.resolve('content/sector4');
     // if the directory doesn't exist, return an empty array
     if (!fs.existsSync(ceoReportsDir)) {
-        console.error('No CEO Reports directory found');
+        console.error('No sector4 directory found');
         return [];
     }
     const files = fs.readdirSync(ceoReportsDir);
