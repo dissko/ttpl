@@ -23,7 +23,7 @@
         timeZone: 'UTC',
     });
 
-    const buttonLabel = isAgenda ? 'View Agenda' : (isCeo ? 'View Report' : 'View Minutes');
+    const buttonLabel = isAgenda ? 'View Sector 3' : (isCeo ? 'View Sector 4' : 'View Sector 2');
 </script>
 
 <div class="card bg-base-100 shadow-md">

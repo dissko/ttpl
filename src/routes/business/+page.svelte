@@ -1,7 +1,5 @@
 <script lang="ts">
 	import PageHeader from '$lib/components/PageHeader.svelte';
-	import BoardMembers from '$lib/components/board/BoardMembers.svelte';
-	import LibraryPolicies from '$lib/components/board/LibraryPolicies.svelte';
 	import Sector2 from '$lib/components/board/Sector2.svelte';
 	import Sector3 from '$lib/components/board/Sector3.svelte';
     import Sector4 from '$lib/components/board/Sector4.svelte';
@@ -9,15 +7,7 @@
 	import SvelteSeo from 'svelte-seo';
 
 	export let data: {
-		boardMembers: {
-			name: string;
-			role: string;
-			order: number;
-		}[];
-		policies: {
-			name: string;
-			pdf: string;
-		}[];
+		
 		meetingMinutes: {
 			date: string;
 			fileLink: string;
@@ -32,13 +22,13 @@
 		}[];
 	};
 
-	const { boardMembers, policies, sector2, sector3, sector4 } = data;
+	const { sector2, sector3, sector4 } = data;
 </script>
 
 <SvelteSeo
 	title="Local Businesses- Tyendinaga Township Public Library"
 	description="See some local businesses from different sectors."
-	canonical="https://ttpl.ca/board"
+	canonical="https://ttpl.ca/business"
 	keywords="tyendinaga, shannonville, belleville, ontario, library, books, events, community, resources"
 />
 

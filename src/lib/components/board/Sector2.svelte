@@ -38,7 +38,7 @@
     <h2 class="text-3xl font-bold mb-4">{heading}</h2>
     <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
         {#each meeting.slice(0, 3) as minute}
-            <MeetingMinuteItem
+            <Sector2Item
                 date={minute.date}
                 fileLink={minute.fileLink}
                 isCeo={inferIsCeo(minute)}

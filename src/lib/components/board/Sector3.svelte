@@ -2,7 +2,7 @@
   import Sector2Item from './Sector2Item.svelte';
   export let meeting: { date: string; fileLink: string }[] = [];
 
-  const heading = 'Sector3';
+  const heading = 'sector3';
   const topThree = meeting.slice(0, 3);
 </script>
 
