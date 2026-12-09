@@ -4,73 +4,16 @@ import type { PageServerLoad } from './$types';
 import matter from 'gray-matter';
 
 export async function load() {
-    const boardMembers = await loadBoardMembers();
-    const policies = await loadPolicies();
-    const meetingMinutes = await loadMeetingMinutes();
-    const meetingAgendas = await loadMeetingAgendas();
-    const ceoReports = await loadCeoReports();
+    const sector2 = await loadSector2();
+    const sector3 = await loadSector3();
+    const sector4 = await loadSector4();
 
-    return { boardMembers: boardMembers, policies: policies, meetingMinutes: meetingMinutes, meetingAgendas: meetingAgendas, ceoReports: ceoReports };
+    return { sector2: sector2, sector3: sector3, sector4: sector4 };
 }
 
-async function loadBoardMembers() {
-    const boardDir = path.resolve('content/board');
-    // if the directory doesn't exist, return an empty array
-    if (!fs.existsSync(boardDir)) {
-        console.error('No Board directory found');
-        return [];
-    }
-    const files = fs.readdirSync(boardDir);
 
-    // if files is empty, return an empty array
-    if (!files.length) {
-        return [];
-    }
-    return files
-        .map((filename) => {
-            const filePath = path.join(boardDir, filename);
-            const fileContent = fs.readFileSync(filePath, 'utf-8');
-            const { data } = matter(fileContent);
 
-            return {
-                name: data.name,
-                role: data.role,
-                order: data.order,
-            };
-        })
-        // order by order ascending
-        .sort((a, b) => a.order - b.order);
-}
-
-async function loadPolicies() {
-    const policiesDir = path.resolve('content/policies');
-    // if the directory doesn't exist, return an empty array
-    if (!fs.existsSync(policiesDir)) {
-        console.error('No Policies directory found');
-        return [];
-    }
-    const files = fs.readdirSync(policiesDir);
-
-    // if files is empty, return an empty array
-    if (!files.length) {
-        return [];
-    }
-    return files
-        .map((filename) => {
-            const filePath = path.join(policiesDir, filename);
-            const fileContent = fs.readFileSync(filePath, 'utf-8');
-            const { data } = matter(fileContent);
-
-            return {
-                name: data.name,
-                pdf: data.pdf,
-            };
-        })
-        // order by name alphabetically
-        .sort((a, b) => a.name.localeCompare(b.name));
-}
-
-async function loadMeetingMinutes(){
+async function loadSector2(){
     const meetingMinutesDir = path.resolve('content/sector2');
     // if the directory doesn't exist, return an empty array
     if (!fs.existsSync(meetingMinutesDir)) {
@@ -98,7 +41,7 @@ async function loadMeetingMinutes(){
 
 }
 
-async function loadMeetingAgendas(){
+async function loadSector3(){
     const meetingAgendasDir = path.resolve('content/sector3');
     // if the directory doesn't exist, return an empty array
     if (!fs.existsSync(meetingAgendasDir)) {
@@ -126,7 +69,7 @@ async function loadMeetingAgendas(){
 
 }
 
-async function loadCeoReports(){
+async function loadSector4(){
     const ceoReportsDir = path.resolve('content/sector4');
     // if the directory doesn't exist, return an empty array
     if (!fs.existsSync(ceoReportsDir)) {
