@@ -35,6 +35,9 @@
                <li>
                 <ActivitiesDropdown />
             </li>
+                        <li>
+                <CommunityDropdown />
+            </li>
             <li>
                 <NatureDropdown />
             </li>
@@ -61,7 +64,7 @@
 		<AboutDropdown />
           <ActivitiesDropdown />
           
-          
+                      <CommunityDropdown />
             <NatureDropdown />
 		<a class="btn btn-ghost btn-sm" href="/resources">Resources</a>
 		<a class="btn btn-ghost btn-sm" href="/contact">Contact</a>
