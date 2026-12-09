@@ -50,7 +50,7 @@
 
 <main class="bg-base-100">
 	<div class="container mx-auto px-4 py-8">
-		<MeetingMinutes meeting={sector2} />
+		<sector2 meeting={sector2} />
         <MeetingAgendas meeting={sector3} />
         <CeoReports reports={sector4} />
 	</div>
