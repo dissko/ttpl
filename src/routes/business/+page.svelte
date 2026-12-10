@@ -40,9 +40,9 @@
 
 <main class="bg-base-100">
 	<div class="container mx-auto px-4 py-8">
-		<sector2 meeting={sector2} />
-        <sector3 meeting={sector3} />
-        <sector4 reports={sector4} />
+		<Sector2 meeting={sector2} />
+        <Sector3 meeting={sector3} />
+        <Sector4 reports={sector4} />
 	</div>
 </main>
 
