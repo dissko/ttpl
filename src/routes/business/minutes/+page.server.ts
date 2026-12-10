@@ -9,13 +9,13 @@ export async function load() {
 }
 
 async function loadSector2(){
-    const meetingMinutesDir = path.resolve('content/sector2');
+    const sector2Dir = path.resolve('content/sector2');
     // if the directory doesn't exist, return an empty array
-    if (!fs.existsSync(meetingMinutesDir)) {
+    if (!fs.existsSync(sector2Dir)) {
         console.error('No Sector 2 directory found');
         return [];
     }
-    const files = fs.readdirSync(meetingMinutesDir);
+    const files = fs.readdirSync(sector2Dir);
 
     // if files is empty, return an empty array
     if (!files.length) {
@@ -23,7 +23,7 @@ async function loadSector2(){
     }
     return files
         .map((filename) => {
-            const filePath = path.join(meetingMinutesDir, filename);
+            const filePath = path.join(sector2Dir, filename);
             const fileContent = fs.readFileSync(filePath, 'utf-8');
             const { data } = matter(fileContent);
 

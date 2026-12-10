@@ -15,11 +15,11 @@
             <Sector2Item
                 date={minute.date}
                 fileLink={minute.fileLink}
-                isCeo={inferIsCeo(minute)}
+                is4={inferIs4(minute)}
             />
         {/each}
     </div>
-    {#if !isCeoSection}
+    {#if !is4Section}
     <div class="mt-6 text-center">
         <a href="/business/minutes" class="btn btn-secondary">View All Sector 2</a>
     </div>

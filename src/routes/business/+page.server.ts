@@ -14,13 +14,13 @@ export async function load() {
 
 
 async function loadSector2(){
-    const meetingMinutesDir = path.resolve('content/sector2');
+    const sector2Dir = path.resolve('content/sector2');
     // if the directory doesn't exist, return an empty array
-    if (!fs.existsSync(meetingMinutesDir)) {
+    if (!fs.existsSync(sector2Dir)) {
         console.error('No Sector 2 directory found');
         return [];
     }
-    const files = fs.readdirSync(meetingMinutesDir);
+    const files = fs.readdirSync(sector2Dir);
 
     // if files is empty, return an empty array
     if (!files.length) {
@@ -28,7 +28,7 @@ async function loadSector2(){
     }
     return files
         .map((filename) => {
-            const filePath = path.join(meetingMinutesDir, filename);
+            const filePath = path.join(sector2Dir, filename);
             const fileContent = fs.readFileSync(filePath, 'utf-8');
             const { data } = matter(fileContent);
 
@@ -42,13 +42,13 @@ async function loadSector2(){
 }
 
 async function loadSector3(){
-    const meetingAgendasDir = path.resolve('content/sector3');
+    const sector3Dir = path.resolve('content/sector3');
     // if the directory doesn't exist, return an empty array
-    if (!fs.existsSync(meetingAgendasDir)) {
+    if (!fs.existsSync(sector3Dir)) {
         console.error('No sector3 directory found');
         return [];
     }
-    const files = fs.readdirSync(meetingAgendasDir);
+    const files = fs.readdirSync(sector3Dir);
 
     // if files is empty, return an empty array
     if (!files.length) {
@@ -56,7 +56,7 @@ async function loadSector3(){
     }
     return files
         .map((filename) => {
-            const filePath = path.join(meetingAgendasDir, filename);
+            const filePath = path.join(sector3Dir, filename);
             const fileContent = fs.readFileSync(filePath, 'utf-8');
             const { data } = matter(fileContent);
 
@@ -70,13 +70,13 @@ async function loadSector3(){
 }
 
 async function loadSector4(){
-    const ceoReportsDir = path.resolve('content/sector4');
+    const sector4Dir = path.resolve('content/sector4');
     // if the directory doesn't exist, return an empty array
-    if (!fs.existsSync(ceoReportsDir)) {
+    if (!fs.existsSync(sector4Dir)) {
         console.error('No sector4 directory found');
         return [];
     }
-    const files = fs.readdirSync(ceoReportsDir);
+    const files = fs.readdirSync(sector4Dir);
 
     // if files is empty, return an empty array
     if (!files.length) {
@@ -84,7 +84,7 @@ async function loadSector4(){
     }
     return files
         .map((filename) => {
-            const filePath = path.join(ceoReportsDir, filename);
+            const filePath = path.join(sector4Dir, filename);
             const fileContent = fs.readFileSync(filePath, 'utf-8');
             const { data } = matter(fileContent);
 
@@ -92,7 +92,7 @@ async function loadSector4(){
                 date: data.date,
                 fileLink: data.fileLink,
                 filePath: filePath,
-                isCeo: true
+                is4: true
             };
         })
         .sort((a, b) => new Date(b.date).getTime() - new Date(a.date).getTime());

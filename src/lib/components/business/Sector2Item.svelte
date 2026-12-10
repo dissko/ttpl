@@ -3,14 +3,14 @@
     export let date: string;
     export let fileLink: string;
     export let isAgenda: boolean = false; // New prop to differentiate between minutes and agendas
-    export let isCeo: boolean = false; // New prop to differentiate between minutes and CEO report
+    export let is4: boolean = false; // New prop to differentiate between minutes and CEO report
 
     // title should be "Sector 3" for agendas, "Sector 4" for CEO reports, otherwise "Sector 2 - MMMM YYYY"
     const dateTitle = new Date(date).toLocaleDateString('en-US', { month: 'long', year: 'numeric' });
 
     const title = isAgenda
         ? `Sector 3 - ${dateTitle}`
-        : isCeo
+        : is4
         ? `Sector 4 - ${dateTitle}`
         : `Sector 2 - ${dateTitle}`;
 
@@ -23,7 +23,7 @@
         timeZone: 'UTC',
     });
 
-    const buttonLabel = isAgenda ? 'View Sector 3' : (isCeo ? 'View Sector 4' : 'View Sector 2');
+    const buttonLabel = isAgenda ? 'View Sector 3' : (is4 ? 'View Sector 4' : 'View Sector 2');
 </script>
 
 <div class="card bg-base-100 shadow-md">
