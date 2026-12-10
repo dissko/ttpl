@@ -193,6 +193,11 @@ collections:
     fields:
       - { label: "Date", name: "date", widget: "datetime", time_format: false, date_format: "YYYY-MM-DD", format: "YYYY-MM-DD" }
       - { label: "PDF File", name: "fileLink", widget: "file" }
+    - { label: "Title", name: "title", widget: "string" }
+      - { label: "Description", name: "description", widget: "text" }
+      - { label: "Link", name: "link", widget: "string"}
+      - { label: "Image", name: "image", widget: "image" }
+
   - name: "sector 3"
     label: "business - sector 3"
     folder: "content/sector3"
@@ -203,7 +208,11 @@ collections:
     fields:
       - { label: "Date", name: "date", widget: "datetime", time_format: false, date_format: "YYYY-MM-DD", format: "YYYY-MM-DD" }
       - { label: "PDF File", name: "fileLink", widget: "file" }
-      
+    - { label: "Title", name: "title", widget: "string" }
+      - { label: "Description", name: "description", widget: "text" }
+      - { label: "Link", name: "link", widget: "string"}
+      - { label: "Image", name: "image", widget: "image" }
+
   - name: "sector 4"
     label: "business - sector 4"
     folder: "content/sector4"
@@ -214,7 +223,10 @@ collections:
     fields:
       - { label: "Date", name: "date", widget: "datetime", time_format: false, date_format: "YYYY-MM-DD", format: "YYYY-MM-DD" }
       - { label: "PDF File", name: "fileLink", widget: "file" }
-
+      - { label: "Title", name: "title", widget: "string" }
+      - { label: "Description", name: "description", widget: "text" }
+      - { label: "Link", name: "link", widget: "string"}
+      - { label: "Image", name: "image", widget: "image" }
 
       # archives
   - name: "archives"
