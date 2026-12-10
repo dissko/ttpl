@@ -14,7 +14,7 @@
   {:else}
     <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
       {#each topThree as item}
-        <Sector2Item date={item.date} fileLink={item.fileLink} isAgenda={true} />
+        <Sector2Item date={item.date} fileLink={item.fileLink} is3={true} />
       {/each}
     </div>
 
