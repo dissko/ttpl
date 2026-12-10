@@ -53,7 +53,10 @@
     <!-- Meeting Minutes List -->
     <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
       {#each paginatedMinutes as minute (minute.date)}
-      <Sector2Item date={minute.date} link={minute.link} />
+      <Sector2Item date={minute.date}
+      title={minute.title}
+      description={minute.description}
+      link={minute.link} />
     {/each}
     
     </div>
