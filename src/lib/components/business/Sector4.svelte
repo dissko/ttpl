@@ -2,7 +2,7 @@
   import Sector2Item from './Sector2Item.svelte';
   export let reports: { date: string; fileLink: string }[] = [];
 
-  const heading = 'sector4';
+  const heading = 'sector 4';
   const topThree = reports.slice(0, 3);
 </script>
 
