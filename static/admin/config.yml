@@ -195,8 +195,8 @@ collections:
       - { label: "PDF File", name: "fileLink", widget: "file" , required: false }
       - { label: "Title", name: "title", widget: "string" }
       - { label: "Description", name: "description", widget: "text" }
-      - { label: "Link", name: "link", widget: "string"}
-      - { label: "Image", name: "image", widget: "image" , required: false }
+      - { label: "Link", name: "link", widget: "string", required: false}
+      - { label: "Image", name: "image", widget: "image" }
 
   - name: "sector 3"
     label: "business - Farms and Agriculture"
@@ -210,8 +210,8 @@ collections:
       - { label: "PDF File", name: "fileLink", widget: "file", required: false  }
       - { label: "Title", name: "title", widget: "string" }
       - { label: "Description", name: "description", widget: "text" }
-      - { label: "Link", name: "link", widget: "string"}
-      - { label: "Image", name: "image", widget: "image" , required: false }
+      - { label: "Link", name: "link", widget: "string", required: false}
+      - { label: "Image", name: "image", widget: "image" }
 
   - name: "sector 4"
     label: "business - Auto and Home Services"
@@ -225,8 +225,8 @@ collections:
       - { label: "PDF File", name: "fileLink", widget: "file", required: false  }
       - { label: "Title", name: "title", widget: "string" }
       - { label: "Description", name: "description", widget: "text" }
-      - { label: "Link", name: "link", widget: "string"}
-      - { label: "Image", name: "image", widget: "image" , required: false }
+      - { label: "Link", name: "link", widget: "string", required: false}
+      - { label: "Image", name: "image", widget: "image" }
 
       # archives
   - name: "archives"
