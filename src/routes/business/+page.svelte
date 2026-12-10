@@ -11,14 +11,31 @@
 		sector2: {
 			date: string;
 			fileLink: string;
+   
+            title: string;
+            description: string;
+            image: string;
+            link: string;
+   
 		}[];
 		sector3: {
 			date: string;
 			fileLink: string;
+   
+            title: string;
+              
+            description: string;
+            image: string;
+            link: string;
         }[];
         sector4: {
             date: string;
             fileLink: string;
+            title: string;
+              
+            description: string;
+            image: string;
+            link: string;
 		}[];
 	};
 

@@ -7,6 +7,12 @@
 		sector2: {
 			date: string;
 			fileLink: string;
+   
+            title: string;
+                
+            description: string;
+            image: string;
+            link: string;
 		}[];
 	};
 

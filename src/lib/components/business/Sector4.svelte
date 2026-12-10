@@ -1,6 +1,6 @@
 <script lang="ts">
   import Sector2Item from './Sector2Item.svelte';
-  export let reports: { date: string; fileLink: string }[] = [];
+  export let reports: { date: string; fileLink: string; title: string; description: string; image: string; link: string}[] = [];
 
   const heading = 'sector 4';
   const topThree = reports.slice(0, 3);
@@ -14,7 +14,7 @@
   {:else}
     <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
       {#each topThree as item}
-        <Sector2Item date={item.date} fileLink={item.fileLink} is4={true} />
+        <Sector2Item date={item.date} link={item.link} is4={true} />
       {/each}
     </div>
 

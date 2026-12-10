@@ -2,6 +2,12 @@
 <script lang="ts">
     export let date: string;
     export let fileLink: string;
+    
+                export let title: string;
+                
+                export let description: string;
+                export let image: string;
+                export let link: string;
     export let is3: boolean = false; // New prop to differentiate between minutes and agendas
     export let is4: boolean = false; // New prop to differentiate between minutes and CEO report
 
@@ -31,7 +37,7 @@
         <h3 class="card-title">{title}</h3>
         <p class="text-sm text-gray-600">{displayDate}</p>
         <div class="card-actions justify-end">
-            <a href={fileLink} target="_blank" class="btn btn-primary btn-sm">{buttonLabel}</a>
+            <a href={link} target="_blank" class="btn btn-primary btn-sm">{buttonLabel}</a>
         </div>
     </div>
 </div>

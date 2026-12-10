@@ -30,6 +30,12 @@ async function loadSector2(){
             return {
                 date: data.date,
                 fileLink: data.fileLink,
+                
+                title: data.title,
+                
+                description: data.description,
+                image: data.image,
+                link: data.link,
             };
         })
         .sort((a, b) => new Date(b.date).getTime() - new Date(a.date).getTime());
