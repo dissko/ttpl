@@ -43,13 +43,10 @@
             <Sector2Item
                 date={minute.date}
                 fileLink={minute.fileLink}
-                
                 title: {minute.title}
-                
                 description: {minute.description}
                 image: {minute.image}
                 link: {minute.link}
-                
                 is4={inferIs4(minute)}
             />
         {/each}
