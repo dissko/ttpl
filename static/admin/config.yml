@@ -184,7 +184,7 @@ collections:
     # Business
 
   - name: "sector 2"
-    label: "business - sector 2"
+    label: "business - Eat, Drink and Shop"
     folder: "content/sector2"
     create: true
     identifier_field: "date"
@@ -199,7 +199,7 @@ collections:
       - { label: "Image", name: "image", widget: "image" , required: false }
 
   - name: "sector 3"
-    label: "business - sector 3"
+    label: "business - Farms and Agriculture"
     folder: "content/sector3"
     create: true
     identifier_field: "date"
@@ -214,7 +214,7 @@ collections:
       - { label: "Image", name: "image", widget: "image" , required: false }
 
   - name: "sector 4"
-    label: "business - sector 4"
+    label: "business - Auto and Home Services"
     folder: "content/sector4"
     create: true
     identifier_field: "date"

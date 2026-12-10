@@ -31,7 +31,7 @@
     const FourCount = meeting?.filter(inferIs4).length ?? 0;
     const is4Section = FourCount > 0 && FourCount >= (meeting?.length ?? 0) / 2;
 
-    const heading = is4Section ? 'sector 4' : 'sector 2';
+    const heading = is4Section ? 'Auto and Home Services' : 'Eat, Drink and Shop';
 
 
 </script>
@@ -53,7 +53,7 @@
     </div>
     {#if !is4Section}
     <div class="mt-6 text-center">
-        <a href="/business/minutes" class="btn btn-secondary">View All Sector 2</a>
+        <a href="/business/minutes" class="btn btn-secondary">View All Eat, Drink and Shop</a>
     </div>
     {/if}
 </section>

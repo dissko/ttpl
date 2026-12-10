@@ -20,8 +20,8 @@
 </script>
 
 <SvelteSeo
-	title="Sector 2 - Tyendinaga Township Public Library"
-	description="View the sector 2."
+	title="Eat, Drink and Shop - Tyendinaga Township Public Library"
+	description="View Eat, Drink and Shop."
 	canonical="https://ttpl.ca/business/minutes"
 	keywords="tyendinaga, shannonville, belleville, ontario, library, books, events, community, resources"
 />
@@ -29,7 +29,7 @@
 	<div class="breadcrumbs p-4 text-sm">
 		<ul>
 			<li><a href="/business">Local Businesses</a></li>
-			<li>Sector 2</li>
+			<li>Eat, Drink and Shop</li>
 		</ul>
 	</div>
 	<main class="bg-base-100">
