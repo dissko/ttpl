@@ -193,7 +193,7 @@ collections:
     fields:
       - { label: "Date", name: "date", widget: "datetime", time_format: false, date_format: "YYYY-MM-DD", format: "YYYY-MM-DD" }
       - { label: "PDF File", name: "fileLink", widget: "file" }
-    - { label: "Title", name: "title", widget: "string" }
+      - { label: "Title", name: "title", widget: "string" }
       - { label: "Description", name: "description", widget: "text" }
       - { label: "Link", name: "link", widget: "string"}
       - { label: "Image", name: "image", widget: "image" }
@@ -208,7 +208,7 @@ collections:
     fields:
       - { label: "Date", name: "date", widget: "datetime", time_format: false, date_format: "YYYY-MM-DD", format: "YYYY-MM-DD" }
       - { label: "PDF File", name: "fileLink", widget: "file" }
-    - { label: "Title", name: "title", widget: "string" }
+      - { label: "Title", name: "title", widget: "string" }
       - { label: "Description", name: "description", widget: "text" }
       - { label: "Link", name: "link", widget: "string"}
       - { label: "Image", name: "image", widget: "image" }
