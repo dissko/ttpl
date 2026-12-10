@@ -9,14 +9,7 @@
     export let is3: boolean = false; // New prop to differentiate between minutes and agendas
     export let is4: boolean = false; // New prop to differentiate between minutes and CEO report
 
-    // title should be "Sector 3" for agendas, "Sector 4" for CEO reports, otherwise "Sector 2 - MMMM YYYY"
-    const dateTitle = new Date(date).toLocaleDateString('en-US', { month: 'long', year: 'numeric' });
 
-    const dTitle = is3
-        ? `Sector 3 - ${dateTitle}`
-        : is4
-        ? `Sector 4 - ${dateTitle}`
-        : `Sector 2 - ${dateTitle}`;
 
     // display Date should be DayOfWeek MMMM DD, YYYY (leave unchanged)
     const displayDate = new Date(date).toLocaleDateString('en-US', {
