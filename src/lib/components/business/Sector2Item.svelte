@@ -26,9 +26,9 @@
 <div class="card bg-base-100 shadow-md">
     <div class="card-body">
         <h3 class="card-title">{title}</h3>
-        <p class="text-sm text-gray-600">{displayDate}</p>
+        <p class="text-sm text-gray-600">{description}</p>
         <div class="card-actions justify-end">
-            <a href={link} target="_blank" class="btn btn-primary btn-sm">{buttonLabel}</a>
+            <a href={link} target="_blank" class="btn btn-primary btn-sm">View {title}</a>
         </div>
     </div>
 </div>
