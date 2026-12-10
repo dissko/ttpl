@@ -12,7 +12,7 @@
     // title should be "Sector 3" for agendas, "Sector 4" for CEO reports, otherwise "Sector 2 - MMMM YYYY"
     const dateTitle = new Date(date).toLocaleDateString('en-US', { month: 'long', year: 'numeric' });
 
-    const title = is3
+    const dTitle = is3
         ? `Sector 3 - ${dateTitle}`
         : is4
         ? `Sector 4 - ${dateTitle}`
