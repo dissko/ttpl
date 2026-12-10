@@ -24,6 +24,10 @@
 </script>
 
 <div class="card bg-base-100 shadow-md">
+        <figure>
+      <img src={image} alt={title} />
+    </figure>
+    
     <div class="card-body">
         <h3 class="card-title">{title}</h3>
         <p class="text-sm text-gray-600">{description}</p>
