@@ -29,7 +29,7 @@
 
     // Determine if this section is CEO reports (majority or all items inferred as CEO)
     const FourCount = meeting?.filter(inferIs4).length ?? 0;
-    const isCeoSection = FourCount > 0 && FourCount >= (meeting?.length ?? 0) / 2;
+    const is4Section = FourCount > 0 && FourCount >= (meeting?.length ?? 0) / 2;
 
     const heading = is4Section ? 'sector 4' : 'sector 2';
 
