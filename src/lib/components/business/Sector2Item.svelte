@@ -2,12 +2,10 @@
 <script lang="ts">
     export let date: string;
     export let fileLink: string;
-    
-                export let title: string;
-                
-                export let description: string;
-                export let image: string;
-                export let link: string;
+    export let title: string;
+    export let description: string;
+    export let image: string;
+    export let link: string;
     export let is3: boolean = false; // New prop to differentiate between minutes and agendas
     export let is4: boolean = false; // New prop to differentiate between minutes and CEO report
 
