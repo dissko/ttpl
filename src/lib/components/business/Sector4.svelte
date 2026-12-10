@@ -15,8 +15,8 @@
     <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
       {#each topThree as item}
         <Sector2Item date={item.date}
-        Sector2Item title={item.title}
-        Sector2Item description={item.description}
+        title={item.title}
+        description={item.description}
         link={item.link}
         is4={true} />
       {/each}
