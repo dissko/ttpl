@@ -15,6 +15,7 @@
     <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
       {#each topThree as item}
         <Sector2Item date={item.date}
+        image={item.image}
         title={item.title}
         description={item.description}
         link={item.link}
