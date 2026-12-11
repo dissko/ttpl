@@ -58,7 +58,7 @@
 
 	};
 
-	const { sector2, sector3, sector4 } = data;
+	const { sector2, sector3, sector4, sector5, sector6 } = data;
 </script>
 
 <SvelteSeo
