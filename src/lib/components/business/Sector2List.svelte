@@ -37,7 +37,7 @@
   </script>
   
   <section class="py-8">
-    <h2 class="text-3xl font-bold mb-4">Eat, Drink and Shop</h2>
+    <h2 class="text-3xl font-bold mb-4">{heading}</h2>
   
     <!-- Search / Filter -->
     <div class="flex flex-col md:flex-row gap-4" style="margin-bottom: 1rem;">
