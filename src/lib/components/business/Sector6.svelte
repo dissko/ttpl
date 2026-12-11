@@ -2,7 +2,7 @@
   import Sector2Item from './Sector2Item.svelte';
   export let reports: { date: string; fileLink: string; title: string; description: string; image: string; link: string}[] = [];
 
-  const heading = 'Auto and Home Services';
+  const heading = 'Community and Recreation';
   const topThree = reports.slice(0, 3);
 </script>
 
@@ -10,7 +10,7 @@
   <h2 class="text-3xl font-bold mb-4">{heading}</h2>
 
   {#if topThree.length === 0}
-    <p class="text-base-content/70">No Sector 4 available.</p>
+    <p class="text-base-content/70">No Sector 6 available.</p>
   {:else}
     <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
       {#each topThree as item}
@@ -19,7 +19,7 @@
         title={item.title}
         description={item.description}
         link={item.link}
-        is4={true} />
+        is6={true} />
       {/each}
     </div>
 

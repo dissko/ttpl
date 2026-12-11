@@ -8,6 +8,9 @@
     export let link: string;
     export let is3: boolean = false; // New prop to differentiate between minutes and agendas
     export let is4: boolean = false; // New prop to differentiate between minutes and CEO report
+    export let is5: boolean = false; // New prop to differentiate between minutes and CEO report
+    export let is6: boolean = false; // New prop to differentiate between minutes and CEO report
+        
 
 
 
