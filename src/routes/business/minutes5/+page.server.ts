@@ -11,7 +11,7 @@ export async function load() {
 async function loadSector6(){
     const sector6Dir = path.resolve('content/sector6');
     // if the directory doesn't exist, return an empty array
-    if (!fs.existsSync(sector2Dir)) {
+    if (!fs.existsSync(sector6Dir)) {
         console.error('No Sector 6 directory found');
         return [];
     }
