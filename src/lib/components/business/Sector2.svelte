@@ -52,8 +52,8 @@
             fromContentFolder3.test(pathD) ||
             fromContentFolder3.test(pathE);
         const linkMatches = /(^|\/)4(\b|\/|\.)/i.test(link);
-        const linkMatches = /(^|\/)5(\b|\/|\.)/i.test(link);
-        const linkMatches = /(^|\/)6(\b|\/|\.)/i.test(link);
+        const linkMatches2 = /(^|\/)5(\b|\/|\.)/i.test(link);
+        const linkMatches3 = /(^|\/)6(\b|\/|\.)/i.test(link);
         return explicit || pathMatches || linkMatches;
         return explicit || pathMatches2 || linkMatches2;
         return explicit || pathMatches3 || linkMatches3;
