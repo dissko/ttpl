@@ -4,7 +4,7 @@
 	import Sector2List from '$lib/components/business/Sector2List.svelte';
 
 	export let data: {
-		sector2: {
+		sector5: {
 			date: string;
 			fileLink: string;
    
@@ -16,25 +16,25 @@
 		}[];
 	};
 
-	const { sector2 } = data;
+	const { sector5 } = data;
 </script>
 
 <SvelteSeo
-	title="Eat, Drink and Shop - Tyendinaga Township Public Library"
-	description="View Eat, Drink and Shop."
-	canonical="https://ttpl.ca/business/minutes"
+	title="Health and Professional Services - Tyendinaga Township Public Library"
+	description="Health and Professional Services"
+	canonical="https://ttpl.ca/business/minutes5"
 	keywords="tyendinaga, shannonville, belleville, ontario, library, books, events, community, resources"
 />
 <MaxWidthContainer>
 	<div class="breadcrumbs p-4 text-sm">
 		<ul>
 			<li><a href="/business">Local Businesses</a></li>
-			<li>Eat, Drink and Shop</li>
+			<li>Health and Professional Services</li>
 		</ul>
 	</div>
 	<main class="bg-base-100">
 		<div class="container mx-auto my-4 px-4">
-			<Sector2List minutes={sector2} />
+			<Sector2List minutes={sector5} />
 		</div>
 	</main>
 </MaxWidthContainer>
