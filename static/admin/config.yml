@@ -243,7 +243,7 @@ collections:
       - { label: "Link", name: "link", widget: "string", required: false}
       - { label: "Image", name: "image", widget: "image" }
       
-- name: "sector 6"
+  - name: "sector 6"
     label: "business - Community and Recreation"
     folder: "content/sector6"
     create: true
