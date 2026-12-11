@@ -60,19 +60,27 @@
 
     };
 
-    // Determine if this section is CEO reports (majority or all items inferred as CEO)
-    const FourCount = meeting?.filter(inferIs4).length ?? 0;
-    const is4Section = FourCount > 0 && FourCount >= (meeting?.length ?? 0) / 2;
+ 
+// Determine the section based on the majority of inferred items
 
-    const heading = is4Section ? 'Auto and Home Services' : 'Eat, Drink and Shop';
-    const FiveCount = meeting?.filter(inferIs5).length ?? 0;
-    const is5Section = FiveCount > 0 && FiveCount >= (meeting?.length ?? 0) / 2;
+const meetingLength = meeting?.length ?? 0;
 
-    const heading = is5Section ? 'Health and Professional Services' : 'Eat, Drink and Shop';
-    const SixCount = meeting?.filter(inferIs6).length ?? 0;
-    const is6Section = SixCount > 0 && SixCount >= (meeting?.length ?? 0) / 2;
+const FourCount = meeting?.filter(inferIs4).length ?? 0;
+const FiveCount = meeting?.filter(inferIs5).length ?? 0;
+const SixCount = meeting?.filter(inferIs6).length ?? 0;
 
-    const heading = is6Section ? 'Community and Recreation' : 'Eat, Drink and Shop';
+let heading = 'Eat, Drink and Shop';
+
+if (meetingLength > 0) {
+    if (FourCount > 0 && FourCount >= meetingLength / 2) {
+        heading = 'Auto and Home Services';
+    } else if (FiveCount > 0 && FiveCount >= meetingLength / 2) {
+        heading = 'Health and Professional Services';
+    } else if (SixCount > 0 && SixCount >= meetingLength / 2) {
+        heading = 'Community and Recreation';
+    }
+}
+
 
 </script>
 
