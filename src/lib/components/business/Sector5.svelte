@@ -26,3 +26,12 @@
 
   {/if}
 </section>
+    <!-- Single View All link -->
+    <div class="mt-6 text-center">
+        <a
+            href="/business/minutes4"
+            class="btn btn-secondary"
+        >
+            View All {heading}
+        </a>
+    </div>
