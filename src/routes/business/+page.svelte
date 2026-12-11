@@ -60,6 +60,8 @@
 		<Sector2 meeting={sector2} />
         <Sector3 meeting={sector3} />
         <Sector4 reports={sector4} />
+        <Sector4 reports={sector5} />
+        <Sector4 reports={sector6} />
 	</div>
 </main>
 
