@@ -3,6 +3,8 @@
 	import Sector2 from '$lib/components/business/Sector2.svelte';
 	import Sector3 from '$lib/components/business/Sector3.svelte';
     import Sector4 from '$lib/components/business/Sector4.svelte';
+    import Sector5 from '$lib/components/business/Sector5.svelte';
+    import Sector6 from '$lib/components/business/Sector6.svelte';
 
 	import SvelteSeo from 'svelte-seo';
 
