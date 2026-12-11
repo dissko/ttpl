@@ -1,4 +1,3 @@
-```svelte
 <!-- src/lib/components/Sector2.svelte -->
 
 <script lang="ts">
@@ -126,4 +125,4 @@
     </div>
 
 </section>
-```
+
