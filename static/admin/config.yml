@@ -227,6 +227,7 @@ collections:
       - { label: "Description", name: "description", widget: "text" }
       - { label: "Link", name: "link", widget: "string", required: false}
       - { label: "Image", name: "image", widget: "image" }
+      
   - name: "sector 5"
     label: "business - Health and Professional Services"
     folder: "content/sector5"
@@ -241,7 +242,8 @@ collections:
       - { label: "Description", name: "description", widget: "text" }
       - { label: "Link", name: "link", widget: "string", required: false}
       - { label: "Image", name: "image", widget: "image" }
-        - name: "sector 6"
+      
+- name: "sector 6"
     label: "business - Community and Recreation"
     folder: "content/sector6"
     create: true
