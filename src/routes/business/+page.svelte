@@ -37,6 +37,25 @@
             image: string;
             link: string;
 		}[];
+          sector5: {
+            date: string;
+            fileLink: string;
+            title: string;
+              
+            description: string;
+            image: string;
+            link: string;
+        }[];
+        sector6: {
+            date: string;
+            fileLink: string;
+            title: string;
+              
+            description: string;
+            image: string;
+            link: string;
+        }[];
+
 	};
 
 	const { sector2, sector3, sector4 } = data;
